@@ -1,9 +1,9 @@
 <div style="text-align:center">
-<img src="https://raw.githubusercontent.com/undecidables/Requirements-Documentation/master/Functional%20Requirements/images/GroupLogo.png" width="400px">
-<img src="https://raw.githubusercontent.com/undecidables/Tenders/master/Project_Tenders/images/Team.JPG" width="400px">
+<img src="https://raw.githubusercontent.com/undecidables/Requirements-Documentation/master/Functional%20Requirements/images/GroupLogo.png" width="200px">
+<img src="https://raw.githubusercontent.com/undecidables/Tenders/master/Project_Tenders/images/Team.JPG" width="200px">
 </div>
 <div style="text-align:center">
-<img src="https://raw.githubusercontent.com/undecidables/Tenders/master/Project_Tenders/images/UP_Logo.PNG" width="400px">
+<img src="https://raw.githubusercontent.com/undecidables/Tenders/master/Project_Tenders/images/UP_Logo.PNG" width="200px">
 </div>
 
 ##Jason Richard Evans
