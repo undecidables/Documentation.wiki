@@ -2,7 +2,7 @@
 
 ## Spring
 * [Official Website](https://spring.io/)
-* [MVC Getting Started](https://spring.io/guides/gs/serving-web-content/)
+* [SpringBoot Getting Started](https://spring.io/guides/gs/serving-web-content/)
 * [SSL and https](http://drissamri.be/blog/java/enable-https-in-spring-boot/)
 * [SSL](http://static.springsource.com/projects/tc-server/6.0/admin/radmserverssl.html)
 
