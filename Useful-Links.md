@@ -17,3 +17,6 @@
 
 ## Mocking Framework
 * [Mockito](http://mockito.org/)
+
+##Other
+* [GSON](https://github.com/google/gson)
