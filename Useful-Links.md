@@ -18,5 +18,8 @@
 ## Mocking Framework
 * [Mockito](http://mockito.org/)
 
+## MongoDB with Java
+* [Getting Started](http://blog.mongodb.org/post/94065240033/getting-started-with-mongodb-and-java-part-i)
+
 ##Other
 * [GSON](https://github.com/google/gson)
