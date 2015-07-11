@@ -1,2 +1,2 @@
-##COSBAS Terms Of Service Agreement
+![##Terms Of Service](http://vietnam-visa.com/wp-content/uploads/2014/06/terms_vietnam-visa.com_.png)
 A section still to be completed at a later stage...
