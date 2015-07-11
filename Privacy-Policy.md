@@ -1,2 +1,2 @@
-##COSBAS Privacy Policy
+![##Privacy Policy](http://www.vin-et-reves.ch/wp-content/uploads/2014/12/Privacy-Policy-banner.png)
 This is a section still to be completed at a later stage...
