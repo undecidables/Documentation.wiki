@@ -17,7 +17,7 @@
 
 **Subject to Change**
 ***
-By accessing the website and system of COSBAS you agree to be bound by the terms and conditions stated above. These terms and conditions are subject to change without notice, from time to time in our sole discretion. We will notify you of amendments to these terms and conditions. If you do not agree with these terms and conditions, please do not access the website or services by the COSBAS system.
+>By accessing the website and system of COSBAS you agree to be bound by the terms and conditions stated above. These terms and conditions are subject to change without notice, from time to time in our sole discretion. We will notify you of amendments to these terms and conditions. If you do not agree with these terms and conditions, please do not access the website or services by the COSBAS system.
 
 **Important Links**
 ***
