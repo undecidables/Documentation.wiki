@@ -24,7 +24,7 @@
 * [Storing and Retrieving Images on MongoDB Link 2] (https://orajavasolutions.wordpress.com/2014/07/02/storing-images-in-a-collection-in-mongodb/)
 
 ###Mongo and Spring
-* [Getting started](http://projects.spring.io/spring-data-mongodb/)
+* [Getting started](http://spring.io/guides/gs/accessing-data-mongodb/)
 * [URL and stuff](http://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html)
 * [More URLs and stuff](http://stackoverflow.com/questions/10249816/how-to-use-spring-to-connect-to-mongodb-which-requires-authentication)
 
