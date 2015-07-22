@@ -19,4 +19,5 @@ Team had the first weekly scrum meeting over TeamSpeak (VoIP Application). We ea
 * **9 July 2015** <br>
 The team again updated each other on what was done by each individual in the last week as well as a few complications with integrating the Google Calendar API and OAuth2.0 API into our system. An issue about lowering the quality of the images we take for facial recognition (size efficiency) was also discussed as the time it takes to take the pictures takes too long. We also started discussing about getting the frontend of the COSBAS system up and running so as to have a visually appealing demo in the next meeting with our client.
 
-* **Future Date: 16 July 2015**
+* **16 July 2015** <br>
+The team updated each other on what was done by each individual in the last week as well as the problems they faced. The problems was the following, due to Authentication added to the Mongo-Server, we had to take a whole other approach with the Mongo Server and Mongo Connection. We decided to use the build in features of Spring Data to connect to our Mongo Server. 
