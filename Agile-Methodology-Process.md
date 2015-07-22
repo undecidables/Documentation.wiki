@@ -12,6 +12,9 @@ Team got together to discuss the provisional functional and architectural requir
 * **9 June 2015** <br>
 Team got together to discuss our plan of action and how we are going to set this project into action. We discussed whom needs to do what.
 
+* **22 July 2015** <br>
+---TBW
+
 ##Weekly Scrum meetings (From 22 June 2015 -  ):
 * **22 June 2015** <br>
 Team had the first weekly scrum meeting over TeamSpeak (VoIP Application). We each discussed what we had done so far, what we still plan to do and what problems we faced. We tried to help each other out with their particular problem.
