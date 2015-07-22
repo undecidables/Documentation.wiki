@@ -13,7 +13,7 @@ Team got together to discuss the provisional functional and architectural requir
 Team got together to discuss our plan of action and how we are going to set this project into action. We discussed whom needs to do what.
 
 * **22 July 2015** <br>
----TBW
+We discussed concerns and questions we received from the client. We also discussed some small questions we had with each others modules and tried to fix errors.
 
 ##Weekly Scrum meetings (From 22 June 2015 -  ):
 * **22 June 2015** <br>
