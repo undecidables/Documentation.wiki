@@ -36,3 +36,4 @@
 * [GSON](https://github.com/google/gson)
 * [Spring Oauth and google](http://stackoverflow.com/questions/13316783/using-google-api-with-spring-security-oauth2-0)
 * [Spring Oauth Restful](https://youtu.be/_myz6jahdQA)
+* [Spring social plugin google documentation](http://gabiaxel.github.io/spring-social-google-reference/)
