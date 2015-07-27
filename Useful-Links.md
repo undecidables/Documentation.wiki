@@ -34,4 +34,5 @@
 
 ##Other
 * [Glorious http server race - Why jetty is better] (https://webtide.com/why-choose-jetty/)
+* [Another reason jetty is better] (http://sohanb.blogspot.com/)
 * [GSON](https://github.com/google/gson)
