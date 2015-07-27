@@ -33,8 +33,5 @@
 * [Google Calendar Java API](https://developers.google.com/google-apps/calendar/quickstart/java)
 
 ##Other
-* [Glorious http server race] (https://webtide.com/why-choose-jetty/)
+* [Glorious http server race - Why jetty is better] (https://webtide.com/why-choose-jetty/)
 * [GSON](https://github.com/google/gson)
-* [Spring Oauth and google](http://stackoverflow.com/questions/13316783/using-google-api-with-spring-security-oauth2-0)
-* [Spring Oauth Restful](https://youtu.be/_myz6jahdQA)
-* [Spring social plugin google documentation](http://gabiaxel.github.io/spring-social-google-reference/)
