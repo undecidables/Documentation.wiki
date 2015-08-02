@@ -5,6 +5,9 @@ This was out first meeting. We discussed the functional requirements and asked q
 * **30 June 2015**  <br>
 In our second meeting we discussed the final quote for the hardware and was given the go ahead by the Client that we may purchase the hardware. We also had some questions to clarify some requirements.
 
+* **28 July 2015** <br>
+In this meeting we discussed some particulars in the requirements documentation we set up earlier in the project timeline of which the client had some questions. We cleared up any inconsistency, inaccuracies and updated the necessary sections in the documents. We also got the chance to demo the facial detection part of our application. The progress of the project and the hardware orders were also discussed.
+
 ##Team Meetings:
 * **21 May 2015** <br>
 Team got together to discuss the provisional functional and architectural requirements as given by the Client. We also started with our functional and architectural requirements documentation.
@@ -24,3 +27,8 @@ The team again updated each other on what was done by each individual in the las
 
 * **16 July 2015** <br>
 The team updated each other on what was done by each individual in the last week as well as the problems they faced. The problems was the following, due to Authentication added to the Mongo-Server, we had to take a whole other approach with the Mongo Server and Mongo Connection. We decided to use the build in features of Spring Data to connect to our Mongo Server. 
+
+* **28 July 2015** <br>
+Right after the meeting with the client the team met up to discuss and to delegate new tasks to the individual team members. The design specifics of the user interface was also discussed with the front-end multi-media team.
+
+* **Future: 3 August 2015**
