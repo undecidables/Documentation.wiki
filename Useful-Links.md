@@ -31,6 +31,7 @@
 ## Google OAuth2.0 and Calendar API
 * [Google OAuth2.0](https://developers.google.com/identity/protocols/OAuth2WebServer)
 * [Google Calendar Java API](https://developers.google.com/google-apps/calendar/quickstart/java)
+* [API Reference Doc](https://developers.google.com/google-apps/calendar/v3/reference/events/insert)
 
 ##Other
 * [Glorious http server race - Why jetty is better] (https://webtide.com/why-choose-jetty/)
