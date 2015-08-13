@@ -37,3 +37,4 @@
 * [Glorious http server race - Why jetty is better] (https://webtide.com/why-choose-jetty/)
 * [Another reason jetty is better] (http://sohanb.blogspot.com/)
 * [GSON](https://github.com/google/gson)
+* [Concurrency: Lock by name](http://stackoverflow.com/questions/5639870/simple-java-name-based-locks) - The second answer here seems simple enough.
