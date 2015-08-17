@@ -35,6 +35,7 @@
 * [Spring social Example](http://callistaenterprise.se/blogg/teknik/2014/09/02/adding-social-login-to-a-website-using-spring-social/)
 * [Nog n voorbeeld](https://developers.google.com/identity/protocols/OAuth2ServiceAccount)
 * [This one is for drive, but maybe its helps](https://developers.google.com/drive/web/auth/web-server)
+* [OAuth web application documentation](https://developers.google.com/api-client-library/java/google-api-java-client/oauth2)
 
 
 
