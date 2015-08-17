@@ -18,6 +18,9 @@ Team got together to discuss our plan of action and how we are going to set this
 * **22 July 2015** <br>
 We discussed concerns and questions we received from the client. We also discussed some small questions we had with each others modules and tried to fix errors.
 
+* **17 August 2015** <br>
+Scheduled a work meeting for the team to sort out problems and to allocate work. This meeting was also to get everybody up to date of progress.
+
 ##Weekly Scrum meetings (From 22 June 2015 -  ):
 * **22 June 2015** <br>
 Team had the first weekly scrum meeting over TeamSpeak (VoIP Application). We each discussed what we had done so far, what we still plan to do and what problems we faced. We tried to help each other out with their particular problem.
@@ -30,5 +33,3 @@ The team updated each other on what was done by each individual in the last week
 
 * **28 July 2015** <br>
 Right after the meeting with the client the team met up to discuss and to delegate new tasks to the individual team members. The design specifics of the user interface was also discussed with the front-end multi-media team.
-
-* **Future: 3 August 2015**
