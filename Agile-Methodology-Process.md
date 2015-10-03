@@ -8,6 +8,9 @@ In our second meeting we discussed the final quote for the hardware and was give
 * **28 July 2015** <br>
 In this meeting we discussed some particulars in the requirements documentation we set up earlier in the project timeline of which the client had some questions. We cleared up any inconsistency, inaccuracies and updated the necessary sections in the documents. We also got the chance to demo the facial detection part of our application. The progress of the project and the hardware orders were also discussed.
 
+* **28 September 2015** <br>
+In this meeting we discussed the possibility of adding a better feedback system for the user when trying to enter the building. We decide on a small LED screen to provide the feedback. We presented our current progress for the project as well as the web interfaces to the client. 
+
 ##Team Meetings:
 * **21 May 2015** <br>
 Team got together to discuss the provisional functional and architectural requirements as given by the Client. We also started with our functional and architectural requirements documentation.
