@@ -24,6 +24,12 @@ We discussed concerns and questions we received from the client. We also discuss
 * **17 August 2015** <br>
 Scheduled a work meeting for the team to sort out problems and to allocate work. This meeting was also to get everybody up to date of progress.
 
+* **14 September 2015** <br>
+We discussed the project day, the setup and also the possibility of custom designed T-Shirts. An update on the Google Calendar Integration was given and possible solutions to problems was discussed.
+
+* **1 October 2015** <br>
+An update was given on the arrangements of project day and also we discussed some web design issues/misunderstandings. We also discussed what each team member should do/finish in the holiday time.
+
 ##Weekly Scrum meetings (From 22 June 2015 -  ):
 * **22 June 2015** <br>
 Team had the first weekly scrum meeting over TeamSpeak (VoIP Application). We each discussed what we had done so far, what we still plan to do and what problems we faced. We tried to help each other out with their particular problem.
