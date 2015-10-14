@@ -30,7 +30,12 @@ We discussed the project day, the setup and also the possibility of custom desig
 * **1 October 2015** <br>
 An update was given on the arrangements of project day and also we discussed some web design issues/misunderstandings. We also discussed what each team member should do/finish in the holiday time.
 
-##Weekly Scrum meetings (From 22 June 2015 -  ):
+* **12 October 2015** <br>
+We had a meeting to discuss the progress made during the short holiday. An update on the shirts was given and then we discussed Demo 5 and what needs to be finished for Demo 5.
+
+##Weekly Scrum meetings (From 22 June 2015 - 28 July 2015):
+###Please Note: Scrum meetings that was not face-to-face is the ones listed here. We had a meeting every Monday on campus to discuss progress and problems.
+
 * **22 June 2015** <br>
 Team had the first weekly scrum meeting over TeamSpeak (VoIP Application). We each discussed what we had done so far, what we still plan to do and what problems we faced. We tried to help each other out with their particular problem.
 
@@ -42,3 +47,7 @@ The team updated each other on what was done by each individual in the last week
 
 * **28 July 2015** <br>
 Right after the meeting with the client the team met up to discuss and to delegate new tasks to the individual team members. The design specifics of the user interface was also discussed with the front-end multi-media team.
+
+##Weekly Scrum meetings (From 8 October 2015 - ):
+* **8 October 2015** <br>
+We had a scrum meeting again over TeamSpeak. We discussed our progress and what we need to complete in the coming week. We gave an update on the notifications, fingerprint recognition and then also the facial recognition.
