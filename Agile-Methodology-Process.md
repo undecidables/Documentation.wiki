@@ -36,7 +36,7 @@ We had a meeting to discuss the progress made during the short holiday. An updat
 * **21 October 2015** <br>
 We had a meeting to go and see how the door operates with the other hardware and to give feedback. We also discussed project day presentations, posters etc. We discussed what still needs to be done. W 
 
-##Weekly Scrum meetings (From 22 June 2015 - 28 July 2015):
+##Weekly Scrum meetings:
 ###Please Note: Scrum meetings that was not face-to-face is the ones listed here. We had a meeting every Monday on campus to discuss progress and problems.
 
 * **22 June 2015** <br>
@@ -51,7 +51,6 @@ The team updated each other on what was done by each individual in the last week
 * **28 July 2015** <br>
 Right after the meeting with the client the team met up to discuss and to delegate new tasks to the individual team members. The design specifics of the user interface was also discussed with the front-end multi-media team.
 
-##Weekly Scrum meetings (From 8 October 2015 - ):
 * **8 October 2015** <br>
 We had a scrum meeting again over TeamSpeak. We discussed our progress and what we need to complete in the coming week. We gave an update on the notifications, fingerprint recognition and then also the facial recognition.
 
